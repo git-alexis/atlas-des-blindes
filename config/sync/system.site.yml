@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: 8Dt5RwcCjBWPI26uQwNdylRsMslnf_lXx8DlHKso6BQ
+langcode: fr
+uuid: 259184f0-500a-434c-9940-16747efea15a
+name: 'Atlas des Blindés'
+mail: admin@example.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /admin/welcome
+weight_select_max: 100
+default_langcode: fr
+mail_notification: null

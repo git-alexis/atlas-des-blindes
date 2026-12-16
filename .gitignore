@@ -1,0 +1,51 @@
+# ==========================================
+# Atlas des Blindés - Git ignore
+# ==========================================
+
+# Composer dependencies
+/vendor/
+
+# Drupal core and contributed extensions
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Drupal generated and uploaded files
+/web/sites/*/files/
+/web/sites/*/private/
+
+# Local Drupal settings
+/web/sites/*/settings.ddev.php
+/web/sites/*/settings.local.php
+/web/sites/*/services.local.yml
+
+# DDEV local files and backups
+/.ddev/db_snapshots/
+/.ddev/config.local.yaml
+/.ddev/config.*.local.yaml
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Frontend dependencies
+node_modules/
+
+# IDE configuration
+/.idea/
+/.vscode/
+
+# Logs, temporary files and backups
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

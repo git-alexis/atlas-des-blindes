@@ -1,0 +1,22 @@
+uuid: f74f11e1-6b66-406b-b9eb-e11375ae65a1
+langcode: fr
+status: true
+dependencies:
+  theme:
+    - default_admin
+_core:
+  default_config_hash: o2qka7Q_RI0cctlckjSI9br-3K_wZjjq59_0Vgq3c8g
+id: default_admin_secondary_local_tasks
+theme: default_admin
+region: pre_content
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Onglets secondaires'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }
